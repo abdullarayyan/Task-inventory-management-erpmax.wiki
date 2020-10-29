@@ -1,0 +1,1 @@
+![](https://github.com/abdullarayyan/Task-inventory-management-erpmax/blob/main/secreenshot/123355951_568632820618506_2932661540968313673_n.png)
