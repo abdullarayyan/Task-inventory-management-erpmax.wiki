@@ -13,7 +13,6 @@ To run this system you will need :
 - Python 3
 - Flask
 - SQLALCHEMY
-- WTForms
 
 Assuming you have Python, proceed to install the rest using the command below:
 
